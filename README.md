@@ -22,6 +22,7 @@ Contains various DSA Questions that I have solved
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/coding-ashish/DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Easy/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Hard/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2256-minimum-average-difference](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Medium/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Easy/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Easy/3069-distribute-elements-into-two-arrays-i/) | Easy |
@@ -60,6 +61,7 @@ Contains various DSA Questions that I have solved
 | [1140-stone-game-ii](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Medium/1140-stone-game-ii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/coding-ashish/DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/coding-ashish/DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [2256-minimum-average-difference](https://github.com/coding-ashish/DSA/tree/main/LeetCode/Medium/2256-minimum-average-difference/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
